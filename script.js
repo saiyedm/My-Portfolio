@@ -1,15 +1,36 @@
-/* variable typing animation script */
-var typed = new Typed(".typing",{
-    strings:["","Computer Security Major","Web Developer","Web Designer","Software Developer","2nd year Student"],
-    typeSpeed:70,
-    BackSpeed:50,
-    loop:true
-})
 
-let menuicon =document.querySelector('#menu-icon');// creating a new menu icon 
-let navbar = document.querySelector('.navbar');
+// Typing animation
+if (typeof Typed !== "undefined" && document.querySelector(".typing")) {
+    new Typed(".typing", {
+        strings: [
+            "Computer Security Student",
+            "GRC Enthusiast",
+            "Cybersecurity Professional",
+            "Software Developer",
+            "AI Governance Enthusiast"
+        ],
+        typeSpeed: 70,
+        backSpeed: 50,
+        backDelay: 1500,
+        loop: true
+    });
+}
 
-menuicon.onclick =() => {// onclick function so when you click, menu icon becomes x to close it and in navbar we are gonna make it active
-    menuicon.classList.toggle('bx-x')// its the x icon
-    navbar.classList.toggle('active');
+// Mobile navigation
+const menuicon = document.querySelector("#menu-icon");
+const navbar = document.querySelector(".navbar");
+
+if (menuicon && navbar) {
+    menuicon.onclick = () => {
+        menuicon.classList.toggle("bx-x");
+        navbar.classList.toggle("active");
+    };
+
+    // Close mobile menu after selecting a section
+    document.querySelectorAll(".navbar a").forEach(link => {
+        link.addEventListener("click", () => {
+            menuicon.classList.remove("bx-x");
+            navbar.classList.remove("active");
+        });
+    });
 }
