@@ -539,3 +539,48 @@ html {
   }
 }
 
+
+
+/* Portfolio update: layout and responsive refinements */
+html { scroll-padding-top: 11rem; }
+.header { padding: 2.5rem 5%; gap: 2rem; }
+.logo { white-space: nowrap; }
+.navbar a { margin-left: 1.8rem; font-size: 1.6rem; white-space: nowrap; }
+.navbar a:hover { border-bottom-color: var(--main); }
+.about { min-height: auto; padding-block: 12rem; }
+.about-content { max-width: 900px; text-align: center; }
+.about-content h2 { text-align: center; margin-bottom: 2.5rem; }
+.about-content p { line-height: 1.8; }
+#experience, #awards, #extracurriculars, #projects { min-height: auto; }
+#experience .extra-container { grid-template-columns: 1fr; max-width: 1000px; margin-inline: auto; }
+#experience .extra-card { padding: 3rem; }
+#experience .extra-card ul { padding-left: 2.5rem; font-size: 1.6rem; line-height: 1.8; }
+#experience .extra-card li + li { margin-top: .7rem; }
+#awards .extra-container { max-width: 1000px; margin-inline: auto; }
+.extra-container, .projectbox { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-items: stretch; }
+.projectcard { width: 100%; line-height: 1.6; cursor: default; }
+.projectcard img { max-width: 100%; height: 200px; min-height: 0; object-fit: contain; }
+.home-image img { object-fit: cover; }
+.heading { font-size: clamp(3.4rem, 5vw, 7rem); overflow-wrap: anywhere; }
+.footer ul { padding-inline: 2rem; line-height: 2; }
+.contact form > div { min-width: 0; max-width: 100%; }
+@media (max-width: 1285px) {
+  .navbar { width: min(90vw, 420px); max-height: 80vh; overflow-y: auto; }
+  .navbar a { margin: 2rem 0; font-size: 1.8rem; white-space: normal; }
+}
+@media (max-width: 600px) {
+  section { padding: 8rem 6%; }
+  .about { padding-block: 8rem; }
+  .home-content h1 { font-size: 5rem; }
+  .home-content h3 { font-size: 2.8rem; }
+  .about-content h2 { font-size: 4.5rem; }
+  .home-image img { width: 65vw; height: 65vw; }
+  .logo { font-size: 2.4rem; }
+  .contact form > div { width: 100%; }
+  .contact form textarea { max-width: 100%; }
+  .footer ul li { margin: .5rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html, * { scroll-behavior: auto; }
+  #stars, #stars2, #stars3 { animation: none; }
+}
