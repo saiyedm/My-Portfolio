@@ -584,3 +584,13 @@ html { scroll-padding-top: 11rem; }
   html, * { scroll-behavior: auto; }
   #stars, #stars2, #stars3 { animation: none; }
 }
+
+/* Expanded professional content */
+.impact-list { padding-left: 2rem; font-size: 1.6rem; line-height: 1.75; text-align: left; width: 100%; }
+.impact-list li + li { margin-top: .8rem; }
+.impact-list li::marker { color: var(--main); }
+.extra-card .competencies, .projectcard .competencies { font-size: 1.4rem; color: var(--main); line-height: 1.7; margin-top: 1.8rem; }
+.projectcard { justify-content: flex-start; padding: 3rem 2.5rem; }
+.projectcard > a { margin-top: auto; }
+#extracurriculars .extra-container { grid-template-columns: 1fr; max-width: 1000px; margin-inline: auto; }
+#projects .projectbox { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
