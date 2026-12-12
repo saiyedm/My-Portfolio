@@ -8,8 +8,8 @@
     Mehwish's Portfolio Website 
   </title><!-- Website title-->
 <link href="style.css" rel="stylesheet"/>
-<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"> <!-- web friendly icons and fonts to be used for free -->
-</link></head>
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/> <!-- web friendly icons and fonts to be used for free -->
+</head>
 <body>
 <div id="stars"></div>
 <div id="stars2"></div>
@@ -27,14 +27,14 @@
 <a href="#projects">Projects</a>
 <a href="#extracurriculars">Leadership</a>
 <a href="#awards">Awards</a>
-<a href="#contact">Contact</a>
+<a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
 </nav>
 <button class="grad-button" onclick="document.location='#contact'"> Contact Me </button>
 </header>
 <section class="home" id="home">
 <div class="home-content">
 <h1> Hi, It's <span> Mehwish </span> </h1>
-<h3> I'm a <span class="typing"> Computer Security Major</span>
+<h3> I'm a <span class="typing">Cybersecurity Student</span>
 </h3>
 <p>I bring together governance, cybersecurity and software engineering to address complex technology challenges. My experience spans enterprise information governance, regulatory accessibility, secure IoT communications and AI-focused technical initiatives, with a focus on building secure, responsible and resilient technology.</p>
 <div class="social-icons">
@@ -52,7 +52,7 @@
 <section class="about" id="about">
 <div class="about-content" style="width:100%; max-width:100%; text-align:center;">
 <h2>About <span> Me </span></h2>
-<p>I am pursuing a Specialized Honours BSc in Computer Security at York University’s Lassonde School of Engineering. My professional experience across Teranet, the Ontario Public Service and Hydroficient connects technical implementation with governance, risk management and business requirements. Through cybersecurity research, technical leadership and applied software projects, I explore how organizations can strengthen security, manage emerging technology risks and enable responsible innovation. My interests include enterprise GRC, data protection and AI governance.</p>
+<p>I am a Cybersecurity student at York University with multidisciplinary experience spanning Governance, Risk &amp; Compliance (GRC), cybersecurity engineering, artificial intelligence and software development. Through my professional experiences at Teranet, the Ontario Public Service and Hydroficient, I have developed a foundation in enterprise information governance, regulatory compliance, security risk assessment and secure system development. My work bridges technical innovation with business objectives, with a particular interest in enterprise cybersecurity, AI governance and responsible innovation.</p><p><strong>Relevant academic coursework:</strong> Information security, cryptography, steganography, malware analysis, access control, qualitative and quantitative risk analysis, security cost-benefit analysis, project management and cybersecurity law.</p>
 <a class="btn" href="https://www.linkedin.com/in/mehwish-saiyed"> Read more</a>
 </div>
 </section>
@@ -62,65 +62,54 @@
 <div class="extra-card">
 <h3>Teranet</h3>
 <p class="extra-time">Data &amp; Information Discovery Analyst Co-op</p>
-
 <ul class="impact-list"><li>Support enterprise information governance and data protection initiatives through Microsoft Purview.</li><li>Contribute to sensitivity-labeling and data classification initiatives, connecting governance requirements with operational considerations.</li><li>Support readiness and business impact assessments for the adoption of information protection controls.</li><li>Develop governance reporting to improve visibility into information protection and compliance considerations.</li><li>Contribute to the alignment of technical controls with enterprise governance objectives.</li></ul><p class="competencies">Microsoft Purview · Information Governance · Data Classification · GRC · Compliance Reporting</p></div>
-<div class="extra-card">
+<div class="extra-card"><h3>Hydroficient</h3><p class="extra-time">Junior Security Engineer | IoT Cyber Defense Externship · Verified by Extern</p><ul class="impact-list"><li>Conducted STRIDE threat modeling, producing architecture diagrams, asset inventories, CIA assessments and prioritized risk registers.</li><li>Evaluated unauthorized access, denial-of-service, spoofing, injection and replay risks.</li><li>Implemented TLS, mutual TLS, HMAC-SHA256 and replay prevention in a simulated IoT pipeline.</li><li>Developed device identity and provisioning policies and a business-focused TLS security assessment.</li><li>Designed controlled adversarial experiments to evaluate control effectiveness and operational impact.</li><li>Integrated machine learning anomaly detection with real-time security monitoring.</li><li>Delivered executive-level recommendations for certificate management, centralized monitoring and incident response.</li></ul><p class="competencies">STRIDE · GRC · PKI · IoT Security · Control Assessment · Risk Management · Machine Learning</p></div><div class="extra-card">
 <h3>Ontario Public Service</h3>
 <p class="extra-time">Software Developer / IT Analyst Co-op</p>
-
 <ul class="impact-list"><li>Contribute to enterprise application development and modernization within a public-sector environment.</li><li>Support AODA accessibility assessments and validation to help align applications with regulatory requirements.</li><li>Conduct quality assurance and system validation to identify issues and support reliable application delivery.</li><li>Use SQL, Excel and Power BI to analyze information and support reporting.</li><li>Collaborate within Agile development workflows to connect technical delivery with business needs.</li></ul><p class="competencies">Software Development · AODA · SQL · Power BI · Quality Assurance · Agile</p></div>
-<div class="extra-card">
-<h3>Hydroficient</h3>
-<p class="extra-time">Junior Security Engineer | Externship</p>
 
-<ul class="impact-list"><li>Developed a simulated IoT water-monitoring environment using Python, MQTT and Mosquitto for a hospitality security scenario.</li><li>Implemented TLS encryption to protect sensor communications and evaluated encrypted versus unencrypted traffic.</li><li>Configured and troubleshot secure broker connections and certificate-based trust.</li><li>Investigated data exposure risks and assessed the effectiveness of transport-layer security controls.</li><li>Produced a business-focused security assessment translating technical findings into mitigation recommendations.</li></ul><p class="competencies">IoT Security · Python · MQTT · TLS · PKI · Security Assessment</p></div>
 </div>
 </section>
 <section class="projects" id="projects">
 <h2 class="heading">Featured Projects</h2>
-<div class="projectbox">
-
+<div class="projectbox"><article class="projectcard featured"><img alt="FORGE / eMAP project evidence" src="forge-model-evaluation.png"/><h3>FORGE / eMAP</h3><p class="extra-time">AI Ignite · Collaborative AI project</p><p>Explored emotion classification with MELD, a dataset of 13,708 utterances across 1,432 dialogues and seven emotion categories. Team results below use the same 100-example test subset.</p><div class="metrics"><div><strong>13,708</strong><small>Dataset utterances</small></div><div><strong>71%</strong><small>Team few-shot accuracy</small></div><div><strong>66.1%</strong><small>Team few-shot macro F1</small></div></div><ul class="impact-list"><li>Contributed to BERT and MELD experimentation and reproducible evaluation workflows.</li><li>The team benchmarked BiLSTM, BERT and Gemini prompting approaches using standardized dataset splits.</li><li>Examined class imbalance, model reliability and macro F1 to understand performance trade-offs.</li></ul><p class="competencies">Python · NLP · BERT · BiLSTM · Gemini API · MELD · Google Colab · GitHub</p><a class="btn" href="https://github.com/sagarh12/forge-workshop">View Project Repository</a></article><article class="projectcard featured"><img alt="HYDROLOGIC project evidence" src="hydrologic-dashboard.png"/><h3>HYDROLOGIC</h3><p class="extra-time">Hydroficient · AI-Driven IoT Cyber Defense</p><p>Designed and evaluated a defense-in-depth architecture for a simulated hospitality water-monitoring system. Results reflect controlled capstone experiments.</p><div class="metrics"><div><strong>100%</strong><small>Tested replay rejection</small></div><div><strong>12</strong><small>Replay configurations</small></div><div><strong>1,607</strong><small>Valid messages in demo</small></div><div><strong>0.780</strong><small>AI model F1</small></div></div><ul class="impact-list"><li>Built Python sensor simulation, JSON telemetry and an MQTT pipeline using Mosquitto.</li><li>Implemented TLS, mutual TLS, HMAC-SHA256 and replay prevention.</li><li>Evaluated replay defenses across 12 test configurations; the combined configuration rejected all tested replay types.</li><li>Built a live dashboard with telemetry, security events and Isolation Forest anomaly detection (precision 100%, recall 64%, F1 78%).</li><li>Produced threat models, security assessments and device provisioning policy.</li></ul><p class="competencies">Python · MQTT · Mosquitto · TLS/mTLS · PKI · HMAC-SHA256 · Isolation Forest</p></article>
 <div class="projectcard">
 <img alt="" src="p2.png"/>
 <h3> ClickShield
       </h3>
-
 <ul class="impact-list"><li>Developed a Chrome extension designed to identify phishing, fraudulent and potentially malicious websites in real time.</li><li>Integrated Google Safe Browsing API with a Flask-based AI-powered backend to support website safety assessments.</li><li>Translated threat intelligence into accessible user-facing safety information.</li><li>Received a shoutout from TD Bank for the project’s fraud prevention impact.</li></ul><p class="competencies">Flask · Google Safe Browsing API · Browser Extensions · Threat Detection</p><a href="https://github.com/Arshya-tech/ClickShield">
-<div class="btn">Review Project</div></a>
-</div>
-<div class="projectcard">
-<img alt="" src="p4.png"/>
-<h3> Cautious Cuisine
-      </h3>
-
-<ul class="impact-list"><li>Developed a web application to help users with food allergies identify suitable dining options.</li><li>Implemented custom menu filtering based on dietary requirements using HTML, CSS and JavaScript.</li><li>Designed an accessible decision-support experience centered on user needs.</li></ul><p class="competencies">HTML · CSS · JavaScript · User-Centered Design</p><a href="https://devpost.com/software/allergy-appetites">
 <div class="btn">Review Project</div></a>
 </div>
 <div class="projectcard">
 <img alt="" src="p3.png"/>
 <h3> Food Bridge
       </h3>
-
 <ul class="impact-list"><li>Developed a real-time platform connecting surplus food donors with food banks and charities.</li><li>Used Firebase to enable real-time updates, donation tracking and geolocation-based mapping.</li><li>Incorporated food safety guidelines into the platform’s design to support responsible donation workflows.</li></ul><p class="competencies">Firebase · JavaScript · Geolocation · Real-Time Data</p><a href="https://devpost.com/software/foodbridge-wiktg5">
 <div class="btn">Review Project</div></a>
+</div><div class="projectcard">
+<img alt="" src="p4.png"/>
+<h3> Cautious Cuisine
+      </h3>
+<ul class="impact-list"><li>Developed a web application to help users with food allergies identify suitable dining options.</li><li>Implemented custom menu filtering based on dietary requirements using HTML, CSS and JavaScript.</li><li>Designed an accessible decision-support experience centered on user needs.</li></ul><p class="competencies">HTML · CSS · JavaScript · User-Centered Design</p><a href="https://devpost.com/software/allergy-appetites">
+<div class="btn">Review Project</div></a>
 </div>
+
 </div>
 </section>
 <section class="extracurriculars" id="extracurriculars">
 <h2 class="heading">Leadership &amp; Technical Initiatives</h2>
-<div class="extra-container">
-<div class="extra-card">
-<h3>Cybercrime Director</h3>
-<p class="extra-time">CSCCY</p>
-<ul class="impact-list"><li>Lead cybersecurity-focused student initiatives centered on cybercrime awareness, emerging threats and digital security.</li><li>Develop research reports exploring cyber threats, vulnerabilities and industry security practices.</li><li>Design technical workshops that connect cybersecurity concepts with practical applications.</li><li>Translate complex research into accessible educational resources and actionable insights.</li></ul><p class="competencies">Cyber Threat Research · Technical Leadership · Security Awareness · Workshop Development</p></div>
-<div class="extra-card">
+<div class="extra-container"><div class="extra-card">
 <h3>Tech Lead</h3>
 <p class="extra-time">AI Ignite</p>
 <ul class="impact-list"><li>Provide technical leadership for student-led AI initiatives, including the FORGE workshop and eMAP project.</li><li>Support collaborative development of hands-on machine learning and natural language processing activities.</li><li>Work with BERT and the MELD dataset to explore emotion recognition and model evaluation.</li><li>Contribute to technical notebooks, reproducible experimentation and practical AI learning experiences.</li><li>Collaborate with team members to align technical implementation with workshop objectives.</li></ul><p class="competencies">AI · Machine Learning · NLP · BERT · Python · GitHub · Technical Leadership</p></div>
 <div class="extra-card">
+<h3>Cybercrime Director</h3>
+<p class="extra-time">Cybersecurity and Cloud Computing Club at YorkU</p>
+<ul class="impact-list"><li>Lead cybersecurity-focused student initiatives centered on cybercrime awareness, emerging threats and digital security.</li><li>Develop research reports exploring cyber threats, vulnerabilities and industry security practices.</li><li>Design technical workshops that connect cybersecurity concepts with practical applications.</li><li>Translate complex research into accessible educational resources and actionable insights.</li></ul><p class="competencies">Cyber Threat Research · Technical Leadership · Security Awareness · Workshop Development</p></div>
+
+<div class="extra-card">
 <h3>Captain – YorkU Badminton Intramurals</h3>
 <p class="extra-time">2024 – Present</p>
-
 <ul class="impact-list"><li>Lead a semi-competitive university badminton team, coordinating participation, match strategy and team collaboration.</li></ul><p class="competencies">Team Leadership · Coordination · Collaboration</p></div>
 </div>
 </section>
@@ -129,15 +118,15 @@
 <div class="extra-container">
 <div class="extra-card">
 <h3>Tentanda Via Award</h3>
-<p class="extra-time">Two-Time Recipient</p>
-<p>Two-time recognition through York University’s Tentanda Via Award.</p></div>
+<p class="extra-time">Two-Time Scholarship Recipient · York University</p>
+<p>Two-time recipient of York University’s prestigious Tentanda Via Award, a university-wide scholarship recognizing outstanding undergraduate students across faculties who demonstrate academic excellence, strength, determination and leadership in initiatives tied to sustainability and meaningful social change.</p></div>
 <div class="extra-card">
 <h3>Farzia Khan Champion for Equity, Diversity and Inclusion (EDI) Prize</h3>
 <p class="extra-time">Award Recipient</p>
 <p>Recognition for contributions to equity, diversity and inclusion.</p></div>
 </div>
 </section>
-<section class="contact" id="contact">
+<section class="extracurriculars" id="skills"><h2 class="heading">Technical <span>Skills</span></h2><p class="section-note">Professional experience, project work, academic foundations and ongoing learning.</p><div class="skill-grid"><div class="extra-card"><h3>Governance, Risk &amp; Compliance</h3><p>Microsoft Purview · Information Governance · STRIDE · Qualitative &amp; Quantitative Risk Analysis · Cost-Benefit Analysis · Policy Development · Data Classification · AODA · Cybersecurity Law (coursework)</p></div><div class="extra-card"><h3>Cybersecurity Engineering</h3><p>Defense-in-Depth · CIA Triad · McCumber Cube · CVE/CWE · Malware Classification · IoT Security · Adversarial Testing · Metasploit (coursework)</p></div><div class="extra-card"><h3>Cryptography &amp; Identity Security</h3><p>TLS/mTLS · PKI · HMAC-SHA256 · Device Provisioning · Replay Prevention · Cryptographic Hashing · Access Control · Steganography (coursework)</p></div><div class="extra-card"><h3>Artificial Intelligence &amp; ML</h3><p>NLP · BERT · BiLSTM (team project) · Isolation Forest · Prompt Engineering · Model Evaluation · Class Imbalance · Responsible AI</p></div><div class="extra-card"><h3>Software Engineering</h3><p>Python · Java · JavaScript · HTML/CSS · Flask · REST APIs · MQTT · JSON · Git/GitHub · QA · Agile</p></div><div class="extra-card"><h3>Data &amp; Analytics</h3><p>SQL · Power BI · Excel · Google Colab · Data Visualization · Compliance Reporting · Synthetic Data</p></div><div class="extra-card"><h3>Cloud &amp; Enterprise Security</h3><p>Azure Fundamentals (studying) · Cloud Governance Fundamentals · Microsoft Purview · Information Protection</p></div><div class="extra-card"><h3>Leadership &amp; Business</h3><p>Technical Leadership · Stakeholder Communication · Project Management Fundamentals · Executive Reporting · Research · Workshop Development · Business Impact Assessment</p></div></div></section><section class="extracurriculars" id="certifications"><h2 class="heading">Certifications &amp; <span>Professional Development</span></h2><div class="skill-grid"><div class="extra-card"><h3>Google Cybersecurity Professional Certificate</h3><p class="extra-time">Google · Currently Pursuing</p><p>Security operations, threat detection, incident response and risk management.</p></div><div class="extra-card"><h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3><p class="extra-time">Microsoft · Currently Pursuing</p><p>Cloud computing, Azure services, security and governance fundamentals.</p></div><div class="extra-card"><h3>CompTIA Security+</h3><p class="extra-time">CompTIA · Currently Pursuing</p><p>Security architecture, threats, cryptography, operations and GRC.</p></div></div></section><section class="contact" id="contact">
 <h2 class="heading"> Get In Touch </h2>
 <form action="https://api.web3forms.com/submit" method="POST">
 <div class="inputgroup">
@@ -170,7 +159,7 @@
 <li> <a href="#projects">Projects</a> </li>
 <li> <a href="#extracurriculars">Leadership</a> </li>
 <li> <a href="#awards">Awards</a> </li>
-<li> <a href="#contact">Contact</a> </li>
+<li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li><li> <a href="#contact">Contact</a> </li>
 </ul>
 <p class="copyright"> © Mehwish Saiyed | All Rights Reserved </p>
 </footer>
