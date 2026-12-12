@@ -597,3 +597,26 @@ html { scroll-padding-top: 11rem; }
 
 /* Version 3 additions */
 .header{padding:2rem 4%;gap:1rem}.navbar a{margin-left:1.3rem}.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2rem}.skill-grid .extra-card{height:auto;min-height:0}.section-note{text-align:center;font-size:1.7rem;margin:0 auto 3rem}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;width:100%;margin:1.5rem 0}.metrics div{border:1px solid var(--main);border-radius:1rem;padding:1rem}.metrics strong,.metrics small{display:block}.metrics strong{font-size:2.5rem;color:var(--main)}.metrics small{font-size:1.3rem}.projectcard.featured img{height:auto;max-height:360px;width:100%;object-fit:contain}.projectcard.featured{grid-column:span 3}.projectcard p{line-height:1.65}#skills,#certifications{min-height:0}#awards .extra-card:first-child{border-color:#d4af37}#awards .extra-card:first-child .extra-time{color:#d4af37}@media(min-width:1000px){#projects .projectbox{grid-template-columns:repeat(6,minmax(0,1fr))}#projects .projectcard:not(.featured){grid-column:span 2}}@media(max-width:999px){.projectcard.featured{grid-column:1/-1}}@media(max-width:1500px){#menu-icon{display:block}.header .grad-button{display:none}.navbar{position:absolute;top:100%;right:0;width:min(90vw,420px);padding:1rem 3rem;background:#080808;border-left:2px solid var(--main);border-bottom:2px solid var(--main);display:none;max-height:80vh;overflow-y:auto}.navbar.active{display:block}.navbar a{display:block;margin:1.8rem 0}}
+
+/* Version 4: compact content-driven sections */
+section:not(#home) { min-height: 0; padding: 5rem 8%; }
+#home { min-height: 100vh; padding: 10rem 8% 4rem; gap: clamp(3rem, 7vw, 10rem); }
+.heading { margin: 0 0 3rem; font-size: clamp(3rem, 4.5vw, 5.4rem); }
+#about .about-content { max-width: 1000px !important; margin-inline: auto; }
+#about .about-content p { margin: 0 0 1.4rem; }
+#about .about-content h2 { margin-bottom: 2rem; }
+.extra-container, .projectbox { gap: 2rem; }
+#experience .extra-card, #extracurriculars .extra-card { padding: 2.5rem; }
+#projects .additional-heading { grid-column: 1/-1; font-size: 2.8rem; margin: 1.5rem 0 0; text-align: center; color: var(--main); }
+#projects .projectbox { align-items: stretch; place-items: stretch; }
+.skill-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.8rem; }
+.skill-grid .extra-card { padding: 2rem; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.2rem; }
+.skill-tags span { font-size: 1.4rem; line-height: 1.4; padding: .5rem .9rem; border-radius: .6rem; background: rgba(37,248,234,.09); border: 1px solid rgba(37,248,234,.2); color: var(--text); }
+#certifications .skill-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+#certifications .extra-time { color: var(--main); margin-bottom: 0; }
+#certifications .extra-card h3 { font-size: 2rem; }
+#contact form { margin: 2rem 0 0; }
+.section-note { margin-bottom: 2rem; }
+@media(max-width: 900px) { #certifications .skill-grid { grid-template-columns: 1fr; } }
+@media(max-width: 600px) { section:not(#home) { padding: 3.5rem 6%; } #home { padding: 10rem 6% 3rem; gap: 3rem; } .skill-grid { grid-template-columns: 1fr; } .heading { margin-bottom: 2rem; } }
