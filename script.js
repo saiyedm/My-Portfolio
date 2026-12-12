@@ -1,9 +1,8 @@
-
 // Typing animation
 if (typeof Typed !== "undefined" && document.querySelector(".typing")) {
     new Typed(".typing", {
         strings: [
-            "Computer Security Student",
+            "Cybersecurity Student",
             "GRC Enthusiast",
             "Cybersecurity Professional",
             "Software Developer",
@@ -16,7 +15,7 @@ if (typeof Typed !== "undefined" && document.querySelector(".typing")) {
     });
 }
 
-// Mobile navigation
+// Mobile navigation menu
 const menuicon = document.querySelector("#menu-icon");
 const navbar = document.querySelector(".navbar");
 
@@ -26,7 +25,7 @@ if (menuicon && navbar) {
         navbar.classList.toggle("active");
     };
 
-    // Close mobile menu after selecting a section
+    // Close mobile menu when a navigation link is clicked
     document.querySelectorAll(".navbar a").forEach(link => {
         link.addEventListener("click", () => {
             menuicon.classList.remove("bx-x");
